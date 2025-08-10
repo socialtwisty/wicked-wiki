@@ -1,0 +1,27 @@
+site_name: Unofficial Wicked Engine Wiki
+theme:
+  name: material
+  features:
+    - navigation.instant         # lightweight client-side navigation
+    - navigation.sections        # grouping nav sections
+    - navigation.expand          # auto-expand all sections
+    - navigation.path            # breadcrumbs
+    - toc.integrate
+    - content.code.copy
+plugins:
+  - search
+  - mermaid2
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid_custom
+  - attr_list
+  - admonition
+  - md_in_html
+  - pymdownx.tabbed:
+      alternate_style: true
+nav:
+  - Home: index.md
+  - Getting Started: getstarted.md
